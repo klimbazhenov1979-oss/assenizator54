@@ -17,6 +17,16 @@ body{min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Ro
 h1{font-size:26px;font-weight:700;line-height:1.18;margin-bottom:8px}
 .hero p{font-size:14px;color:#cbd5e1;line-height:1.48}
 .lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.9px;color:#94a3b8;margin-bottom:9px;display:block}
+.call{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;padding:16px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);margin-bottom:10px}
+.call:active{transform:scale(.98);background:rgba(255,255,255,.2)}
+.c-s{font-size:11px;color:#94a3b8;text-transform:uppercase}
+.c-n{font-size:20px;font-weight:700;display:block;margin-top:2px}
+.go{background:#38bdf8;color:#080c14;padding:9px 14px;border-radius:11px;font-size:13px;font-weight:700}
+.msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.m{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:11px 6px;border-radius:12px;font-size:13px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
+.tg{border-color:rgba(56,189,248,.4);color:#7dd3fc}
+.wa{border-color:rgba(52,211,153,.4);color:#6ee7b7}
+.mx{border-color:rgba(167,139,250,.4);color:#c4b5fd}
 .vols{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
 .v{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:15px;padding:14px 8px;text-align:center;cursor:pointer;transition:.15s}
 .v.on{background:rgba(56,189,248,.25);border-color:#38bdf8;transform:translateY(-2px)}
@@ -34,8 +44,6 @@ h1{font-size:26px;font-weight:700;line-height:1.18;margin-bottom:8px}
 .row:first-child{padding-top:0}
 .row span{color:#94a3b8}
 .row b{text-align:right}
-.step{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:11px 13px;border-radius:13px;font-size:13px;margin-bottom:8px}
-.num{width:22px;height:22px;border-radius:7px;background:rgba(56,189,248,.2);color:#38bdf8;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 details{background:rgba(15,23,42,.52);border:1px solid rgba(255,255,255,.12);border-radius:14px;margin-bottom:8px;overflow:hidden}
 details[open]{border-color:rgba(56,189,248,.45)}
 summary{list-style:none;padding:14px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer}
@@ -43,56 +51,45 @@ summary::-webkit-details-marker{display:none}
 .ic{width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:16px;color:#38bdf8;flex-shrink:0;transition:.2s}
 details[open] .ic{transform:rotate(45deg);background:rgba(56,189,248,.2)}
 .ans{padding:10px 14px 14px;font-size:13px;color:#cbd5e1;line-height:1.45;border-top:1px solid rgba(255,255,255,.06)}
-.call{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;padding:16px;border-radius:16px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);margin-bottom:10px}
-.call:active{transform:scale(.98);background:rgba(255,255,255,.2)}
-.c-s{font-size:11px;color:#94a3b8;text-transform:uppercase}
-.c-n{font-size:20px;font-weight:700;display:block;margin-top:2px}
-.go{background:#38bdf8;color:#080c14;padding:9px 14px;border-radius:11px;font-size:13px;font-weight:700}
-.msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
-.m{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:11px 6px;border-radius:12px;font-size:13px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
-.tg{border-color:rgba(56,189,248,.4);color:#7dd3fc}
-.wa{border-color:rgba(52,211,153,.4);color:#6ee7b7}
-.mx{border-color:rgba(167,139,250,.4);color:#c4b5fd}
 .note{background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.22);border-radius:13px;padding:12px;font-size:12px;color:#bae6fd;line-height:1.45;text-align:center}
 .foot{display:flex;justify-content:space-between;font-size:11px;color:#64748b;padding-top:8px;border-top:1px solid rgba(255,255,255,.07)}
 </style>
 </head>
-<body>
+<body onload="let a='310',b='-44-',c='06',m='+7 ',d='913 ',e='743-76-66',p1=a+b+c,p2=m+d+e,r1='3104406',r2='+79137437666';document.getElementById('n1').textContent=p1;document.getElementById('c1').href='tel:'+r1;document.getElementById('n2').textContent=p2;document.getElementById('c2').href='tel:'+r2;document.getElementById('tg').href='https://t.me">
 <div class="glow"></div>
 <div class="wrap">
 <div class="top"><div class="stat"><span class="dot"></span>Новосибирск · Левый берег</div><button class="snd" type="button" onclick="if(!window.t){let c=new(window.AudioContext||window.webkitAudioContext)(),i=0;window.t=setInterval(()=>{let o=c.createOscillator(),g=c.createGain();o.type='sawtooth';o.frequency.value=320+(i++%6)*65;g.gain.setValueAtTime(.035,c.currentTime);g.gain.exponentialRampToValueAtTime(.0008,c.currentTime+.16);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.17)},190);this.textContent='🔊';this.classList.add('on')}else{clearInterval(window.t);window.t=0;this.textContent='🔇';this.classList.remove('on')}">🔇</button></div>
 
 <div class="hero"><h1>Вызов машины на левом берегу</h1><p>Оперативная подача спецтехники по левобережью Новосибирска и ближайшему пригороду. Работаем быстро, качественно и надёжно — принимаем заявки по номеру телефона и в мессенджерах.</p></div>
 
-<div><span class="lbl">1. Объём цистерны</span><div class="vols">
+<div><span class="lbl">1. Связаться с диспетчером</span>
+<a id="c1" href="#" class="call"><div><span class="c-s">Городской · Новосибирск</span><span id="n1" class="c-n">Загрузка...</span></div><div class="go">Позвонить</div></a>
+<a id="c2" href="#" class="call"><div><span class="c-s">Мобильный · Прямой</span><span id="n2" class="c-n">Загрузка...</span></div><div class="go">Позвонить</div></a>
+<div class="msgs"><a id="tg" href="#" class="m tg">Telegram</a><a id="wa" href="#" class="m wa">WhatsApp</a><a id="mx" href="#" class="m mx">Max</a></div>
+</div>
+
+<div><span class="lbl">2. Объём цистерны</span><div class="vols">
 <div class="v on" onclick="document.querySelectorAll('.v').forEach(x=>x.classList.remove('on'));this.classList.add('on')"><b>4,5</b><span>куба</span></div>
 <div class="v" onclick="document.querySelectorAll('.v').forEach(x=>x.classList.remove('on'));this.classList.add('on')"><b>5</b><span>кубов</span></div>
 <div class="v" onclick="document.querySelectorAll('.v').forEach(x=>x.classList.remove('on'));this.classList.add('on')"><b>9</b><span>кубов</span></div>
 </div></div>
 
-<div><span class="lbl">2. Наши преимущества</span><div class="feats">
+<div><span class="lbl">3. Районы обслуживания</span><div class="box"><div class="tags"><span class="tag">Левый берег (НСК)</span><span class="tag">Кировский район</span><span class="tag">Ленинский район</span><span class="tag">г. Обь</span><span class="tag">Толмачёво</span></div></div></div>
+
+<div><span class="lbl">4. Наши преимущества</span><div class="feats">
 <div class="ft"><b>Быстро и оперативно</b><span>Подача техники по району без лишних задержек</span></div>
 <div class="ft"><b>Качественно и надёжно</b><span>Аккуратное выполнение работ и опытные водители</span></div>
 <div class="ft"><b>Выбор объёма</b><span>Подберём машину на 4,5, 5 или 9 кубов под задачу</span></div>
 <div class="ft"><b>Честный расчёт</b><span>Цены могут отличаться — точную сумму назовёт диспетчер</span></div>
 </div></div>
 
-<div><span class="lbl">3. Районы обслуживания</span><div class="box"><div class="tags"><span class="tag">Левый берег (НСК)</span><span class="tag">Кировский район</span><span class="tag">Ленинский район</span><span class="tag">г. Обь</span><span class="tag">Толмачёво</span></div></div></div>
-
-<div><span class="lbl">4. Условия заказа</span><div class="box">
+<div><span class="lbl">5. Условия заказа</span><div class="box">
 <div class="row"><span>Приём заявок</span><b>Телефон, Telegram, WhatsApp, Max</b></div>
 <div class="row"><span>Доступные машины</span><b>4,5 м³ / 5 м³ / 9 м³</b></div>
 <div class="row"><span>Стоимость услуг</span><b>Могут отличаться, уточняйте у диспетчера</b></div>
 <div class="row"><span>Длина шланга и детали</span><b>Уточняются у диспетчера</b></div>
 </div></div>
 
-<div><span class="lbl">5. Порядок заказа</span>
-<div class="step"><div class="num">1</div><span>Выберите нужный объём машины выше</span></div>
-<div class="step"><div class="num">2</div><span>Позвоните или напишите в удобный мессенджер</span></div>
-<div class="step"><div class="num">3</div><span>Уточните адрес, цену, длину шланга и подачу у диспетчера</span></div>
-</div>
-
 <div><span class="lbl">6. Ответы на вопросы</span>
 <details onclick="document.querySelectorAll('details').forEach(d=>{if(d!==this)d.removeAttribute('open')})"><summary><span>Сколько стоит вызов машины?</span><span class="ic">+</span></summary><div class="ans">Цены могут отличаться в зависимости от района, выбранного объёма цистерны и условий подъезда. Точную цену спрашивайте у диспетчера при звонке или в сообщении.</div></details>
 <details onclick="document.querySelectorAll('details').forEach(d=>{if(d!==this)d.removeAttribute('open')})"><summary><span>Какая длина шланга у машины?</span><span class="ic">+</span></summary><div class="ans">Необходимую длину шланга и особенности подъезда к объекту уточняйте напрямую у диспетчера перед выездом техники.</div></details>
-<details onclick="document.querySelectorAll('details').forEach(d=>{if(d!==this)d.removeAttribute('open')})"><summary><span>Как быстро приезжает техника?</span><span class="ic">+</span></summary><div class="ans">Мы работаем быстро и оперативно по всему левому берегу Новосибирска (Кировский, Ленинский районы), а также в г. Обь и Толмачёво.</div></details>
